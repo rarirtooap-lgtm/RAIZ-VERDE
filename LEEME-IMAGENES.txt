@@ -1,0 +1,16 @@
+IMÁGENES DEL SITIO RAÍZ VERDE
+=============================
+
+Coloca tus fotos en ESTA MISMA CARPETA (junto a index.html) con estos nombres exactos:
+
+  slide-1.jpg   -> Slider, diapositiva 1 (verduras frescas de colores)
+  slide-2.jpg   -> Slider, diapositiva 2 (legumbres)
+  slide-3.jpg   -> Slider, diapositiva 3 (granos y cereales)
+  slide-4.jpg   -> Slider, diapositiva 4 (frutas)
+  nosotros.jpg  -> Foto de la página Nosotros (vertical)
+
+Tamaño sugerido: slider 1600 x 700 px · nosotros 900 x 1100 px.
+Mientras no existan, el sitio muestra un fondo degradado en su lugar.
+
+Para Google Ads: usa fotos propias o con licencia comercial, sin
+marcas visibles, sin textos encima y sin imágenes de "antes y después".
